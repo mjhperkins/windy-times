@@ -14,7 +14,7 @@ Wind energy news frontend. An Astro static site that consumes the AusWindNews RS
 - **URL**: https://windytimes.michaelperkinsprojects.com
 - **Server**: `root@news.michaelperkinsprojects.com`
 - **Container**: `gw0w0o8k0gog4skc8ckwwgkc-*` (nginx)
-- **Coolify**: manual deploy required after push (no auto-deploy)
+- **Coolify**: the server rebuilds the site from `main` at 10 past every hour to pick up new articles, so a push to `main` goes live within the hour. Deploy manually in Coolify to publish sooner.
 - **GitHub**: https://github.com/mjhperkins/windy-times
 
 ## Database
